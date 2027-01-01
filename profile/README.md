@@ -66,4 +66,4 @@ Licences are set per repository. Please check for a `LICENSE` file in the one yo
 
 ---
 
-Built at [Conceptometry](https://conceptometry.com) by [Yashraj Pahwa](https://www.linkedin.com/in/yashrajpahwa/).
+Built at [Conceptometry](https://conceptometry.com) by [Yashraj Pahwa](https://www.github.com/yashrajpahwa/).
